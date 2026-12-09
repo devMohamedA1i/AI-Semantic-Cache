@@ -4,6 +4,8 @@ An OpenAI-compatible proxy that returns a cached completion when a new prompt is
 semantically close to one it has already answered. Responses live in a local
 SQLite database; no Redis, vector database, or hosted service is required.
 
+Built in Python for local AI, LLM, and RAG engineering workflows—designed to run offline with deterministic tests and zero paid API dependencies.
+
 ## Problem
 
 LLM-backed products spend latency and money answering prompts they have already
